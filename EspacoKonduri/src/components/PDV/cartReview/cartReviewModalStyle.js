@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const Overlay = styled.View`
   flex: 1;
@@ -21,7 +22,7 @@ export const ModalHeader = styled.View`
   margin-bottom: 16px;
 `;
 
-export const ModalTitle = styled.Text`
+export const ModalTitle = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
@@ -51,13 +52,13 @@ export const ItemInfo = styled.View`
   flex: 1;
 `;
 
-export const ItemTitle = styled.Text`
+export const ItemTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ItemPrice = styled.Text`
+export const ItemPrice = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -80,7 +81,7 @@ export const QtyButton = styled.TouchableOpacity`
   align-items: center;
 `;
 
-export const QtyText = styled.Text`
+export const QtyText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -93,7 +94,7 @@ export const RemoveButton = styled.TouchableOpacity`
   padding: 6px;
 `;
 
-export const ItemSubtotal = styled.Text`
+export const ItemSubtotal = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #6B5300;
@@ -109,13 +110,13 @@ export const TotalRow = styled.View`
   margin-top: 8px;
 `;
 
-export const TotalLabel = styled.Text`
+export const TotalLabel = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const TotalValue = styled.Text`
+export const TotalValue = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: #6B5300;
@@ -124,14 +125,14 @@ export const TotalValue = styled.Text`
 export const ProceedButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   margin-top: 16px;
 `;
 
-export const ProceedButtonText = styled.Text`
+export const ProceedButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;

@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const BellButton = styled.TouchableOpacity`
   width: 40px;
@@ -24,7 +25,7 @@ export const Badge = styled.View`
   padding-horizontal: 4px;
 `;
 
-export const BadgeText = styled.Text`
+export const BadgeText = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #FFFFFF;

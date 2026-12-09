@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -6,22 +7,34 @@ export const Container = styled.View`
   padding-horizontal: 20px;
 `;
 
+// Área do meio rola; cabeçalho e botão de finalizar ficam sempre visíveis,
+// mesmo em telas pequenas ou com fonte/zoom do Android aumentados.
+export const Conteudo = styled.ScrollView`
+  flex: 1;
+`;
+
+export const RodapeFixo = styled.View`
+  padding-top: 12px;
+`;
+
 export const FinalizeButton = styled.TouchableOpacity`
   background-color: #FFD000;
   border-radius: 14px;
-  height: 56px;
+  min-height: 56px;
+  padding-horizontal: 16px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   elevation: 3;
 `;
 
-export const FinalizeButtonText = styled.Text`
+export const FinalizeButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
   letter-spacing: 0.5px;
   margin-left: 8px;
+  flex-shrink: 1;
 `;
 
 export const ItemsSummaryCard = styled.View`
@@ -33,7 +46,7 @@ export const ItemsSummaryCard = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const ItemsSummaryTitle = styled.Text`
+export const ItemsSummaryTitle = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
@@ -48,13 +61,13 @@ export const ItemRow = styled.View`
   padding-vertical: 5px;
 `;
 
-export const ItemName = styled.Text`
+export const ItemName = styled(Texto)`
   font-size: 13px;
   color: #1A1A1A;
   flex: 1;
 `;
 
-export const ItemQtyPrice = styled.Text`
+export const ItemQtyPrice = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
@@ -70,7 +83,7 @@ export const QrCodeCard = styled.View`
   align-items: center;
 `;
 
-export const QrCodeLoadingText = styled.Text`
+export const QrCodeLoadingText = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 10px;
@@ -92,7 +105,7 @@ export const QrCodeCopyRow = styled.TouchableOpacity`
   margin-top: 4px;
 `;
 
-export const QrCodeCopyText = styled.Text`
+export const QrCodeCopyText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #FFFFFF;
@@ -110,7 +123,7 @@ export const QrCodeStatusRow = styled.View`
   justify-content: center;
 `;
 
-export const QrCodeStatusText = styled.Text`
+export const QrCodeStatusText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B5300;
@@ -128,7 +141,7 @@ export const QrCodePaidBox = styled.View`
   justify-content: center;
 `;
 
-export const QrCodePaidText = styled.Text`
+export const QrCodePaidText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -143,7 +156,7 @@ export const QrCodeErrorBox = styled.View`
   align-items: center;
 `;
 
-export const QrCodeErrorText = styled.Text`
+export const QrCodeErrorText = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   text-align: center;
@@ -154,7 +167,7 @@ export const RetryButton = styled.TouchableOpacity`
   padding: 6px 12px;
 `;
 
-export const RetryButtonText = styled.Text`
+export const RetryButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #8A6A00;
@@ -171,7 +184,7 @@ export const MaquininhaCard = styled.View`
   margin-bottom: 20px;
 `;
 
-export const MaquininhaText = styled.Text`
+export const MaquininhaText = styled(Texto)`
   flex: 1;
   font-size: 13px;
   color: #6B5300;

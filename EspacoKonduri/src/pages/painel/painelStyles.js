@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.SafeAreaView`
   flex: 1;
@@ -20,13 +21,13 @@ export const GreetingContainer = styled.View`
   flex-direction: column;
 `;
 
-export const GreetingTitle = styled.Text`
+export const GreetingTitle = styled(Texto)`
   font-size: 23px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const GreetingSubtitle = styled.Text`
+export const GreetingSubtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
@@ -61,7 +62,7 @@ export const RevenueCardHeader = styled.View`
   margin-bottom: 8px;
 `;
 
-export const RevenueTitle = styled.Text`
+export const RevenueTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -69,7 +70,7 @@ export const RevenueTitle = styled.Text`
   margin-left: 8px;
 `;
 
-export const RevenueValue = styled.Text`
+export const RevenueValue = styled(Texto)`
   font-size: 30px;
   font-weight: bold;
   color: #1A1A1A;
@@ -93,7 +94,7 @@ export const StatCard = styled.View`
   elevation: 1;
 `;
 
-export const StatLabel = styled.Text`
+export const StatLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.color || '#6B6B6B')};
@@ -101,7 +102,7 @@ export const StatLabel = styled.Text`
   letter-spacing: 0.5px;
 `;
 
-export const StatValue = styled.Text`
+export const StatValue = styled(Texto)`
   font-size: 17px;
   font-weight: bold;
   color: ${props => (props.valueColor || '#1A1A1A')};
@@ -114,13 +115,13 @@ export const SectionHeader = styled.View`
   margin-bottom: 12px;
 `;
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const SectionLink = styled.Text`
+export const SectionLink = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #8A6A00;
@@ -154,7 +155,7 @@ export const RankBadge = styled.View`
   margin-right: 14px;
 `;
 
-export const RankBadgeText = styled.Text`
+export const RankBadgeText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -164,14 +165,14 @@ export const RankInfo = styled.View`
   flex-direction: column;
 `;
 
-export const RankItemTitle = styled.Text`
+export const RankItemTitle = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 2px;
 `;
 
-export const RankItemSubtitle = styled.Text`
+export const RankItemSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
 `;
@@ -194,7 +195,7 @@ export const NavItem = styled.TouchableOpacity`
   flex: 1;
 `;
 
-export const NavText = styled.Text`
+export const NavText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.active ? '#8A6A00' : '#6B6B6B')};
@@ -226,13 +227,13 @@ export const LowStockTextGroup = styled.View`
   flex: 1;
 `;
 
-export const LowStockTitle = styled.Text`
+export const LowStockTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B5300;
 `;
 
-export const LowStockSubtitle = styled.Text`
+export const LowStockSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B5300;
   margin-top: 2px;

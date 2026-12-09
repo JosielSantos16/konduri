@@ -1,4 +1,5 @@
 import styled from "styled-components/native";
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const DividerRow = styled.View`
   flex-direction: row;
@@ -12,7 +13,7 @@ export const DividerLine = styled.View`
   background-color: #E6E6E0;
 `;
 
-export const DividerText = styled.Text`
+export const DividerText = styled(Texto)`
   font-size: 12px;
   color: #9E9E9E;
   margin-horizontal: 10px;

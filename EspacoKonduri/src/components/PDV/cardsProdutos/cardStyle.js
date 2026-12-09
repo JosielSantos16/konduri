@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const ProductCard = styled.TouchableOpacity`
   width: 48%;
@@ -38,14 +39,14 @@ export const CardContent = styled.View`
   padding: 10px;
 `;
 
-export const ProductTitle = styled.Text`
+export const ProductTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 2px;
 `;
 
-export const StockText = styled.Text`
+export const StockText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.semEstoque ? '#C0392B' : props.estoqueBaixo ? '#6B5300' : '#6B6B6B')};
@@ -58,7 +59,7 @@ export const ProductFooter = styled.View`
   align-items: center;
 `;
 
-export const ProductPrice = styled.Text`
+export const ProductPrice = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #6B5300;
@@ -89,7 +90,7 @@ export const QtyButton = styled.TouchableOpacity`
   align-items: center;
 `;
 
-export const QtyText = styled.Text`
+export const QtyText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -105,7 +106,7 @@ export const EsgotadoBadge = styled.View`
   border-radius: 8px;
 `;
 
-export const EsgotadoText = styled.Text`
+export const EsgotadoText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #FFFFFF;
@@ -124,7 +125,7 @@ export const DestaqueBadge = styled.View`
   z-index: 1;
 `;
 
-export const DestaqueText = styled.Text`
+export const DestaqueText = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #FFFFFF;

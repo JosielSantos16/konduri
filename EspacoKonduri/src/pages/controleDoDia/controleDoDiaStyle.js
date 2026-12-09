@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -23,13 +24,13 @@ export const BackButton = styled.TouchableOpacity`
 
 export const HeaderTitles = styled.View``;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderDate = styled.Text`
+export const HeaderDate = styled(Texto)`
   font-size: 13px;
   color: #1A1A1A;
   font-weight: bold;
@@ -45,7 +46,7 @@ export const UserBadge = styled.View`
   border-radius: 16px;
 `;
 
-export const UserBadgeText = styled.Text`
+export const UserBadgeText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -61,7 +62,7 @@ export const SectionHeader = styled.View`
   margin-top: 8px;
 `;
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
@@ -78,7 +79,7 @@ export const EmptyState = styled.View`
   padding: 40px 20px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;
@@ -88,14 +89,14 @@ export const EmptyStateText = styled.Text`
 export const FecharCaixaButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   margin: 16px 20px 24px 20px;
 `;
 
-export const FecharCaixaButtonText = styled.Text`
+export const FecharCaixaButtonText = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #FFFFFF;
@@ -120,7 +121,7 @@ export const FAB = styled.TouchableOpacity`
   shadow-radius: 6px;
 `;
 
-export const FABLabel = styled.Text`
+export const FABLabel = styled(Texto)`
   position: absolute;
   bottom: 168px;
   right: 20px;

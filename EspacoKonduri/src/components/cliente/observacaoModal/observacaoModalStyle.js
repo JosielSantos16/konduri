@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../../styles/TextoEscalavel';
 
 export const Overlay = styled.View`
   flex: 1;
@@ -20,13 +21,13 @@ export const Header = styled.View`
   margin-bottom: 12px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   background-color: #FAFAF7;
   border-radius: 12px;
   border-width: 1px;
@@ -42,12 +43,12 @@ export const Input = styled.TextInput`
 export const SaveButton = styled.TouchableOpacity`
   background-color: #FFD000;
   border-radius: 12px;
-  height: 48px;
+  min-height: 48px;
   justify-content: center;
   align-items: center;
 `;
 
-export const SaveButtonText = styled.Text`
+export const SaveButtonText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;

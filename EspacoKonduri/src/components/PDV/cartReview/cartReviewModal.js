@@ -2,6 +2,7 @@ import React from 'react';
 import { Modal, FlatList, TextInput } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../../styles/TextoEscalavel';
 import { formatPrice } from '../../../utils/formatPrice';
 import {
   Overlay,
@@ -31,14 +32,14 @@ const ObservacaoContainer = styled.View`
   margin-bottom: 6px;
 `;
 
-const ObservacaoLabel = styled.Text`
+const ObservacaoLabel = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
   margin-bottom: 6px;
 `;
 
-const ObservacaoInput = styled.TextInput`
+const ObservacaoInput = styled(CampoTexto)`
   background-color: #FAFAF7;
   border-radius: 10px;
   border-width: 1px;

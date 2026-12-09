@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -15,13 +16,13 @@ export const HeaderTopRow = styled.View`
   align-items: flex-start;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 24px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-bottom: 15px;
@@ -49,7 +50,7 @@ export const InlineSearchRow = styled.View`
   height: 44px;
   margin-bottom: 10px;
 `;
-export const InlineSearchInput = styled.TextInput`
+export const InlineSearchInput = styled(CampoTexto)`
   flex: 1;
   font-size: 13px;
   color: #1A1A1A;
@@ -79,7 +80,7 @@ export const DateFilterButton = styled.TouchableOpacity`
   padding: 8px 12px;
 `;
 
-export const DateFilterText = styled.Text`
+export const DateFilterText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -87,7 +88,7 @@ export const DateFilterText = styled.Text`
   margin-right: 6px;
 `;
 
-export const TotalRecordsText = styled.Text`
+export const TotalRecordsText = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   font-weight: bold;
@@ -99,12 +100,12 @@ export const TodayButton = styled.TouchableOpacity`
   background-color:  #1A1A1A;
   border-radius: 12px;
   padding-horizontal: 14px;
-  height: 40px;
+  min-height: 40px;
   margin-left: 10px;
   elevation: 2;
 `;
 
-export const TodayButtonText = styled.Text`
+export const TodayButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #FFFFFF;
@@ -117,7 +118,7 @@ export const OrderToggleButton = styled.TouchableOpacity`
   padding: 4px 8px;
 `;
 
-export const OrderToggleText = styled.Text`
+export const OrderToggleText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
@@ -137,7 +138,7 @@ export const PaymentChip = styled.TouchableOpacity`
   margin-right: 8px;
 `;
 
-export const PaymentChipText = styled.Text`
+export const PaymentChipText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: ${(props) => (props.active ? '#1A1A1A' : '#6B6B6B')};
@@ -162,13 +163,13 @@ export const AtendenteResumoCard = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const AtendenteResumoNome = styled.Text`
+export const AtendenteResumoNome = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
 `;
 
-export const AtendenteResumoValor = styled.Text`
+export const AtendenteResumoValor = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -185,7 +186,7 @@ export const ClosedOperationBanner = styled.View`
   margin-bottom: 12px;
 `;
 
-export const ClosedOperationText = styled.Text`
+export const ClosedOperationText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   font-weight: bold;
@@ -204,7 +205,7 @@ export const EmptyState = styled.View`
   padding: 40px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;
@@ -217,7 +218,7 @@ export const ComissaoSection = styled.View`
   margin-bottom: 14px;
 `;
 
-export const ComissaoSectionTitle = styled.Text`
+export const ComissaoSectionTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -231,11 +232,11 @@ export const ComissaoButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
   padding-horizontal: 14px;
-  height: 40px;
+  min-height: 40px;
   elevation: 2;
 `;
 
-export const ComissaoButtonText = styled.Text`
+export const ComissaoButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #FFFFFF;
@@ -252,7 +253,7 @@ export const ComissaoBadge = styled.View`
   margin-left: 6px;
 `;
 
-export const ComissaoBadgeText = styled.Text`
+export const ComissaoBadgeText = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #1A1A1A;
@@ -279,7 +280,7 @@ export const ComissaoModalHeader = styled.View`
   margin-bottom: 16px;
 `;
 
-export const ComissaoModalTitle = styled.Text`
+export const ComissaoModalTitle = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
@@ -289,13 +290,13 @@ export const ComissaoModalCloseButton = styled.TouchableOpacity`
   padding: 4px;
 `;
 
-export const ComissaoModalSubtitle = styled.Text`
+export const ComissaoModalSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-bottom: 16px;
 `;
 
-export const ComissaoModalEmptyText = styled.Text`
+export const ComissaoModalEmptyText = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   text-align: center;

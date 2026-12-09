@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -21,7 +22,7 @@ export const BackButton = styled.TouchableOpacity`
   margin-right: 12px;
 `;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
@@ -47,7 +48,7 @@ export const PhotoPreview = styled.Image`
   height: 120px;
 `;
 
-export const PhotoPickerText = styled.Text`
+export const PhotoPickerText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
@@ -59,7 +60,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -77,7 +78,7 @@ export const InputContainer = styled.View`
   height: 52px;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
@@ -87,7 +88,7 @@ export const Row = styled.View`
   flex-direction: row;
 `;
 
-export const ErrorText = styled.Text`
+export const ErrorText = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
@@ -109,13 +110,13 @@ export const CategoryButton = styled.TouchableOpacity`
   elevation: ${props => (props.selected ? 2 : 0)};
 `;
 
-export const CategoryButtonText = styled.Text`
+export const CategoryButtonText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: ${props => (props.selected ? '#6B5300' : '#6B6B6B')};
 `;
 
-export const TextArea = styled.TextInput`
+export const TextArea = styled(CampoTexto)`
   font-size: 15px;
   color: #1A1A1A;
   padding: 14px;
@@ -137,14 +138,14 @@ export const PreviewBox = styled.View`
   margin-bottom: 20px;
 `;
 
-export const PreviewLabel = styled.Text`
+export const PreviewLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #1A1A1A;
   letter-spacing: 0.5px;
 `;
 
-export const PreviewValue = styled.Text`
+export const PreviewValue = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #1A1A1A;
@@ -154,7 +155,7 @@ export const PreviewValue = styled.Text`
 export const SaveButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 54px;
+  min-height: 54px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
@@ -162,7 +163,7 @@ export const SaveButton = styled.TouchableOpacity`
   margin-bottom: 30px;
 `;
 
-export const SaveButtonText = styled.Text`
+export const SaveButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;
@@ -179,7 +180,7 @@ export const ErrorBox = styled.View`
   margin-bottom: 16px;
 `;
 
-export const GeneralErrorText = styled.Text`
+export const GeneralErrorText = styled(Texto)`
   color: #C0392B;
   font-size: 13px;
   text-align: center;
@@ -200,7 +201,7 @@ export const Chip = styled.TouchableOpacity`
   background-color: ${props => (props.selected ? '#FFF7D1' : '#FFFFFF')};
 `;
 
-export const ChipText = styled.Text`
+export const ChipText = styled(Texto)`
   font-size: 13px;
   font-weight: ${props => (props.selected ? 'bold' : 'normal')};
   color: ${props => (props.selected ? '#6B5300' : '#333333')};

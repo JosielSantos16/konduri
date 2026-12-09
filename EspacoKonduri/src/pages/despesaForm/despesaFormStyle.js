@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -27,7 +28,7 @@ export const BackButton = styled.TouchableOpacity`
   margin-right: 12px;
 `;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
@@ -41,7 +42,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -59,31 +60,31 @@ export const InputContainer = styled.View`
   height: 52px;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
 `;
 
-export const InputPrefix = styled.Text`
+export const InputPrefix = styled(Texto)`
   font-size: 15px;
   color: #6B6B6B;
   margin-right: 6px;
 `;
 
-export const InputText = styled.Text`
+export const InputText = styled(Texto)`
   flex: 1;
   font-size: 15px;
   color: ${(props) => (props.placeholder ? '#9E9E9E' : '#1A1A1A')};
 `;
 
-export const ErrorText = styled.Text`
+export const ErrorText = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
 `;
 
-export const HelperText = styled.Text`
+export const HelperText = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 4px;
@@ -105,7 +106,7 @@ export const SegmentButton = styled.TouchableOpacity`
   elevation: ${(props) => (props.selected ? 2 : 0)};
 `;
 
-export const SegmentButtonText = styled.Text`
+export const SegmentButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: ${(props) => (props.selected ? '#6B5300' : '#6B6B6B')};
@@ -126,7 +127,7 @@ export const Chip = styled.TouchableOpacity`
   background-color: ${(props) => (props.selected ? '#FFF7D1' : '#FFFFFF')};
 `;
 
-export const ChipText = styled.Text`
+export const ChipText = styled(Texto)`
   font-size: 13px;
   font-weight: ${(props) => (props.selected ? 'bold' : 'normal')};
   color: ${(props) => (props.selected ? '#6B5300' : '#333333')};
@@ -152,7 +153,7 @@ export const MonthArrow = styled.TouchableOpacity`
   background-color: #F1F1EB;
 `;
 
-export const MonthLabel = styled.Text`
+export const MonthLabel = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -169,7 +170,7 @@ export const SwitchRow = styled.View`
   padding: 10px 14px;
 `;
 
-export const SwitchLabel = styled.Text`
+export const SwitchLabel = styled(Texto)`
   font-size: 15px;
   color: #1A1A1A;
 `;
@@ -181,7 +182,7 @@ export const TextAreaContainer = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const TextArea = styled.TextInput`
+export const TextArea = styled(CampoTexto)`
   font-size: 15px;
   color: #1A1A1A;
   padding: 14px;
@@ -192,7 +193,7 @@ export const TextArea = styled.TextInput`
 export const SaveButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 54px;
+  min-height: 54px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
@@ -201,7 +202,7 @@ export const SaveButton = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.6 : 1)};
 `;
 
-export const SaveButtonText = styled.Text`
+export const SaveButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;
@@ -218,7 +219,7 @@ export const ErrorBox = styled.View`
   margin-bottom: 16px;
 `;
 
-export const GeneralErrorText = styled.Text`
+export const GeneralErrorText = styled(Texto)`
   color: #C0392B;
   font-size: 13px;
   text-align: center;

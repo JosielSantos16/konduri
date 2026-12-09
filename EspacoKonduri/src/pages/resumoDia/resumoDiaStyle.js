@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -23,13 +24,13 @@ export const BackButton = styled.TouchableOpacity`
 
 export const HeaderTitles = styled.View``;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderSubtitle = styled.Text`
+export const HeaderSubtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -49,7 +50,7 @@ export const TotalCardHeader = styled.View`
   margin-bottom: 8px;
 `;
 
-export const TotalLabel = styled.Text`
+export const TotalLabel = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -57,7 +58,7 @@ export const TotalLabel = styled.Text`
   margin-left: 8px;
 `;
 
-export const TotalValue = styled.Text`
+export const TotalValue = styled(Texto)`
   font-size: 32px;
   font-weight: bold;
   color: #1A1A1A;
@@ -78,7 +79,7 @@ export const StatCard = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const StatLabel = styled.Text`
+export const StatLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${(props) => props.color || '#6B6B6B'};
@@ -86,13 +87,13 @@ export const StatLabel = styled.Text`
   letter-spacing: 0.3px;
 `;
 
-export const StatValue = styled.Text`
+export const StatValue = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: ${(props) => props.valueColor || '#1A1A1A'};
 `;
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -109,7 +110,7 @@ export const EmptyState = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   text-align: center;
@@ -126,14 +127,14 @@ export const CommissionCard = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const CommissionTitle = styled.Text`
+export const CommissionTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 4px;
 `;
 
-export const CommissionSubtitle = styled.Text`
+export const CommissionSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-bottom: 16px;
@@ -148,7 +149,7 @@ export const CommissionResultBox = styled.View`
   align-items: center;
 `;
 
-export const CommissionResultLabel = styled.Text`
+export const CommissionResultLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B5300;
@@ -156,7 +157,7 @@ export const CommissionResultLabel = styled.Text`
   margin-bottom: 4px;
 `;
 
-export const CommissionResultValue = styled.Text`
+export const CommissionResultValue = styled(Texto)`
   font-size: 28px;
   font-weight: bold;
   color: #6B5300;
@@ -169,11 +170,11 @@ export const LogoutButton = styled.TouchableOpacity`
   border-width: 1.5px;
   border-color: #C0392B;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   margin-bottom: 30px;
 `;
 
-export const LogoutButtonText = styled.Text`
+export const LogoutButtonText = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #C0392B;
@@ -193,7 +194,7 @@ export const DateSelectorButton = styled.TouchableOpacity`
   align-self: flex-start;
 `;
 
-export const DateSelectorText = styled.Text`
+export const DateSelectorText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -208,7 +209,7 @@ export const StatusBox = styled.View`
   align-items: center;
 `;
 
-export const StatusText = styled.Text`
+export const StatusText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   color: ${(props) => (props.definida ? '#2E5A1E' : '#6B6B6B')};

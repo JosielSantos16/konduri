@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const Header = styled.View`
   flex-direction: row;
@@ -21,13 +22,13 @@ export const HeaderTitleContainer = styled.View`
   flex-direction: column;
 `;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderSubtitle = styled.Text`
+export const HeaderSubtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;

@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const Atalho = styled.TouchableOpacity`
   flex-direction: row;
@@ -25,13 +26,13 @@ export const Textos = styled.View`
   flex: 1;
 `;
 
-export const Titulo = styled.Text`
+export const Titulo = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitulo = styled.Text`
+export const Subtitulo = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;

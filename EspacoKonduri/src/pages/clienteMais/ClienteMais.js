@@ -2,6 +2,7 @@ import React from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 import NavBarCliente from '../../components/cliente/navBar/NavBarCliente';
 
 const Container = styled.View`
@@ -16,7 +17,7 @@ const Content = styled.View`
   padding: 30px;
 `;
 
-const Title = styled.Text`
+const Title = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
@@ -24,7 +25,7 @@ const Title = styled.Text`
   text-align: center;
 `;
 
-const Subtitle = styled.Text`
+const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 8px;

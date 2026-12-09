@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -13,13 +14,13 @@ export const Header = styled.View`
   padding: 20px 20px 12px 20px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 23px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -40,13 +41,13 @@ export const PeriodoChip = styled.TouchableOpacity`
   background-color: ${(props) => (props.selected ? '#FFD000' : '#FFFFFF')};
 `;
 
-export const PeriodoChipText = styled.Text`
+export const PeriodoChipText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: ${(props) => (props.selected ? '#1A1A1A' : '#6B6B6B')};
 `;
 
-export const PeriodoLabel = styled.Text`
+export const PeriodoLabel = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -72,12 +73,12 @@ export const DataBotao = styled.View`
   padding: 10px 12px;
 `;
 
-export const DataBotaoTexto = styled.Text`
+export const DataBotaoTexto = styled(Texto)`
   font-size: 14px;
   color: #1A1A1A;
 `;
 
-export const DataSeparador = styled.Text`
+export const DataSeparador = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-horizontal: 8px;
@@ -97,7 +98,7 @@ export const AvisoBox = styled.View`
   margin-bottom: 14px;
 `;
 
-export const AvisoTexto = styled.Text`
+export const AvisoTexto = styled(Texto)`
   flex: 1;
   font-size: 12px;
   line-height: 17px;
@@ -119,7 +120,7 @@ export const CardHeader = styled.View`
   margin-bottom: 6px;
 `;
 
-export const CardTitle = styled.Text`
+export const CardTitle = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 0.8px;
@@ -127,13 +128,13 @@ export const CardTitle = styled.Text`
   color: ${(props) => props.cor || '#6B6B6B'};
 `;
 
-export const FaturamentoValor = styled.Text`
+export const FaturamentoValor = styled(Texto)`
   font-size: 30px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const FaturamentoDetalhe = styled.Text`
+export const FaturamentoDetalhe = styled(Texto)`
   font-size: 12px;
   color: #1A1A1A;
   opacity: 0.95;
@@ -156,13 +157,13 @@ export const IndicadorCard = styled.View`
   margin-horizontal: 5px;
 `;
 
-export const IndicadorValor = styled.Text`
+export const IndicadorValor = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
 `;
 
-export const IndicadorDetalhe = styled.Text`
+export const IndicadorDetalhe = styled(Texto)`
   font-size: 12px;
   color: ${(props) => props.cor || '#6B6B6B'};
   margin-top: 4px;
@@ -177,7 +178,7 @@ export const ResultadoCard = styled.View`
   margin-bottom: 12px;
 `;
 
-export const ResultadoValor = styled.Text`
+export const ResultadoValor = styled(Texto)`
   font-size: 26px;
   font-weight: bold;
   color: ${(props) => props.cor};
@@ -189,12 +190,12 @@ export const LinhaDetalhe = styled.View`
   margin-top: 6px;
 `;
 
-export const LinhaDetalheLabel = styled.Text`
+export const LinhaDetalheLabel = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
 `;
 
-export const LinhaDetalheValor = styled.Text`
+export const LinhaDetalheValor = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #333333;
@@ -211,7 +212,7 @@ export const LinkLinha = styled.TouchableOpacity`
   margin-bottom: 12px;
 `;
 
-export const LinkTexto = styled.Text`
+export const LinkTexto = styled(Texto)`
   flex: 1;
   font-size: 14px;
   font-weight: bold;

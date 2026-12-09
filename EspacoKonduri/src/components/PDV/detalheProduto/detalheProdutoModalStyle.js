@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const Overlay = styled.TouchableOpacity`
   flex: 1;
@@ -14,6 +15,7 @@ export const Content = styled.View`
   padding: 20px;
   width: 100%;
   max-width: 340px;
+  max-height: 100%;
 `;
 
 export const CloseButton = styled.TouchableOpacity`
@@ -41,14 +43,14 @@ export const ImagemPlaceholder = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Titulo = styled.Text`
+export const Titulo = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 4px;
 `;
 
-export const Preco = styled.Text`
+export const Preco = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #6B5300;
@@ -63,18 +65,18 @@ export const InfoRow = styled.View`
   border-top-color: #F1F1EB;
 `;
 
-export const InfoLabel = styled.Text`
+export const InfoLabel = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
 
-export const InfoValue = styled.Text`
+export const InfoValue = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Observacoes = styled.Text`
+export const Observacoes = styled(Texto)`
   font-size: 12px;
   color: #6B5300;
   margin-top: 12px;

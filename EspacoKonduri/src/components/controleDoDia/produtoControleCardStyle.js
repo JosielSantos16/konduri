@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Card = styled.View`
   background-color: #FFFFFF;
@@ -43,7 +44,7 @@ export const ImagePlaceholder = styled.View`
   align-items: center;
 `;
 
-export const ProductName = styled.Text`
+export const ProductName = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
@@ -63,7 +64,7 @@ export const SaldoBadge = styled.View`
   align-items: center;
 `;
 
-export const SaldoBadgeLabel = styled.Text`
+export const SaldoBadgeLabel = styled(Texto)`
   font-size: 9px;
   font-weight: bold;
   color: ${props =>
@@ -72,7 +73,7 @@ export const SaldoBadgeLabel = styled.Text`
   margin-bottom: 2px;
 `;
 
-export const SaldoBadgeValue = styled.Text`
+export const SaldoBadgeValue = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: ${props =>
@@ -89,7 +90,7 @@ export const StatBlock = styled.View`
   flex: 1;
 `;
 
-export const StatLabel = styled.Text`
+export const StatLabel = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #9E9E9E;
@@ -97,7 +98,7 @@ export const StatLabel = styled.Text`
   letter-spacing: 0.3px;
 `;
 
-export const StatValue = styled.Text`
+export const StatValue = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -118,7 +119,7 @@ export const EditButton = styled.TouchableOpacity`
   shadow-radius: 3px;
 `;
 
-export const EditButtonText = styled.Text`
+export const EditButtonText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #1A1A1A;
@@ -134,7 +135,7 @@ export const AlertaEstoque = styled.View`
   margin-bottom: 10px;
 `;
 
-export const AlertaEstoqueText = styled.Text`
+export const AlertaEstoqueText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.baixo ? '#6B5300' : '#C0392B')};

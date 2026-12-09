@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { Platform, ActivityIndicator } from "react-native";
+import { ActivityIndicator } from "react-native";
 import { useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import Logo from "../../assets/logo.jpg";
@@ -50,7 +50,7 @@ export default function Login() {
   } = useLogin();
 
   return (
-    <Container behavior={Platform.OS === "ios" ? "padding" : "height"}>
+    <Container>
       <LogoContainer>
         <LogoImage source={Logo} />
       </LogoContainer>

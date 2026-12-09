@@ -1,13 +1,13 @@
 import styled from 'styled-components/native';
+import TelaRolavel from '../../styles/TelaRolavel';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
-export const Container = styled.View`
+export const Container = styled(TelaRolavel)`
   flex: 1;
   background-color: #FAFAF7;
-  justify-content: center;
-  padding: 24px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: #1A1A1A;
@@ -15,7 +15,7 @@ export const Title = styled.Text`
   margin-bottom: 6px;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   text-align: center;
@@ -42,7 +42,7 @@ export const PhotoPreview = styled.Image`
   height: 120px;
 `;
 
-export const PhotoPickerText = styled.Text`
+export const PhotoPickerText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
@@ -54,7 +54,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -71,12 +71,12 @@ export const InputContainer = styled.View`
   justify-content: center;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   font-size: 15px;
   color: #1A1A1A;
 `;
 
-export const ErrorText = styled.Text`
+export const ErrorText = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
@@ -85,14 +85,14 @@ export const ErrorText = styled.Text`
 export const SaveButton = styled.TouchableOpacity`
   background-color: #FFD000;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   margin-top: 10px;
 `;
 
-export const SaveButtonText = styled.Text`
+export const SaveButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;

@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { Platform, ActivityIndicator, KeyboardAvoidingView } from "react-native";
+import { ActivityIndicator } from "react-native";
 import { useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import Logo from "../../assets/logo.jpg";
@@ -25,6 +25,7 @@ import {
   GeneralErrorText,
   CreateButton,
   CreateButtonText,
+  Container,
 } from "./cadastroStyle";
 
 export default function Cadastro() {
@@ -54,10 +55,7 @@ export default function Cadastro() {
   } = useCadastro();
 
   return (
-    <KeyboardAvoidingView
-      style={{ flex: 1, backgroundColor: "#FAFAF7", justifyContent: "center", padding: 24 }}
-      behavior={Platform.OS === "ios" ? "padding" : "height"}
-    >
+    <Container>
       <LogoContainer>
         <LogoImage source={Logo} />
       </LogoContainer>
@@ -156,6 +154,6 @@ export default function Cadastro() {
       <GoogleSignInButton onPress={fazerLoginComGoogle} disabled={false} />
 
       <AuthFooter texto="Já tem uma conta?" linkTexto="Entrar" onPress={() => router.back()} />
-    </KeyboardAvoidingView>
+    </Container>
   );
 }

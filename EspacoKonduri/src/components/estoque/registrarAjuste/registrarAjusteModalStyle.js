@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 // Mesmo visual do modal de entrada, mais o seletor de tipo de saída
 export * from '../registrarEntrada/registrarEntradaModalStyle';
@@ -19,13 +20,13 @@ export const TipoButton = styled.TouchableOpacity`
   background-color: ${(props) => (props.active ? '#FFFFFF' : 'transparent')};
 `;
 
-export const TipoButtonText = styled.Text`
+export const TipoButtonText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: ${(props) => (props.active ? '#8A6A00' : '#6B6B6B')};
 `;
 
-export const DescricaoTipo = styled.Text`
+export const DescricaoTipo = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-bottom: 14px;

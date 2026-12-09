@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const BottomNavBar = styled.View`
   flex-direction: row;
@@ -18,7 +19,7 @@ export const NavItem = styled.TouchableOpacity`
   flex: 1;
 `;
 
-export const NavText = styled.Text`
+export const NavText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.active ? '#8A6A00' : '#6B6B6B')};

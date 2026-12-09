@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -25,13 +26,13 @@ export const Avatar = styled.Image`
   margin-bottom: 14px;
 `;
 
-export const Nome = styled.Text`
+export const Nome = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Cargo = styled.Text`
+export const Cargo = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 4px;
@@ -62,14 +63,14 @@ export const InfoTextGroup = styled.View`
   margin-left: 12px;
 `;
 
-export const InfoLabel = styled.Text`
+export const InfoLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #9E9E9E;
   letter-spacing: 0.3px;
 `;
 
-export const InfoValue = styled.Text`
+export const InfoValue = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -83,11 +84,11 @@ export const LogoutButton = styled.TouchableOpacity`
   border-width: 1.5px;
   border-color: #C0392B;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   margin-bottom: 20px;
 `;
 
-export const LogoutButtonText = styled.Text`
+export const LogoutButtonText = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #C0392B;
@@ -119,11 +120,11 @@ export const EditButton = styled.TouchableOpacity`
   border-width: 1.5px;
   border-color: #1A1A1A;
   border-radius: 12px;
-  height: 48px;
+  min-height: 48px;
   margin-bottom: 12px;
 `;
 
-export const EditButtonText = styled.Text`
+export const EditButtonText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -137,10 +138,16 @@ export const ModalOverlay = styled.View`
   padding: 24px;
 `;
 
-export const ModalContent = styled.View`
+// Rolável para o botão de salvar não sumir em telas pequenas ou com fonte aumentada
+export const ModalContent = styled.ScrollView.attrs({
+  contentContainerStyle: { padding: 20 },
+  keyboardShouldPersistTaps: 'handled',
+  showsVerticalScrollIndicator: false,
+})`
   background-color: #FFFFFF;
   border-radius: 20px;
-  padding: 20px;
+  flex-grow: 0;
+  flex-shrink: 1;
 `;
 
 export const ModalHeader = styled.View`
@@ -150,13 +157,13 @@ export const ModalHeader = styled.View`
   margin-bottom: 16px;
 `;
 
-export const ModalTitle = styled.Text`
+export const ModalTitle = styled(Texto)`
   font-size: 17px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ModalLabel = styled.Text`
+export const ModalLabel = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -175,7 +182,7 @@ export const ModalInputRow = styled.View`
   height: 50px;
 `;
 
-export const ModalInput = styled.TextInput`
+export const ModalInput = styled(CampoTexto)`
   flex: 1;
   font-size: 14px;
   color: #1A1A1A;
@@ -184,13 +191,13 @@ export const ModalInput = styled.TextInput`
 export const ModalSaveButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 50px;
+  min-height: 50px;
   justify-content: center;
   align-items: center;
   margin-top: 20px;
 `;
 
-export const ModalSaveButtonText = styled.Text`
+export const ModalSaveButtonText = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #FFFFFF;
@@ -208,13 +215,13 @@ export const ToggleTextGroup = styled.View`
   margin-right: 12px;
 `;
 
-export const ToggleTitle = styled.Text`
+export const ToggleTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ToggleSubtitle = styled.Text`
+export const ToggleSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -224,11 +231,11 @@ export const DangerButton = styled.TouchableOpacity`
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  height: 48px;
+  min-height: 48px;
   margin-top: 4px;
 `;
 
-export const DangerButtonText = styled.Text`
+export const DangerButtonText = styled(Texto)`
   font-size: 13px;
   color: #C0392B;
   margin-left: 6px;

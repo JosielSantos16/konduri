@@ -1,5 +1,5 @@
 import React from 'react';
-import { Modal } from 'react-native';
+import { Modal, ScrollView } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { formatPrice } from '../../../utils/formatPrice';
 import {
@@ -29,32 +29,37 @@ export default function DetalheProdutoModal({ visible, item, onClose }) {
             <Ionicons name="close" size={22} color="#1A1A1A" />
           </CloseButton>
 
-          {item.image ? (
-            <ImagemGrande source={{ uri: item.image }} resizeMode="cover" />
-          ) : (
-            <ImagemPlaceholder>
-              <Ionicons name="image-outline" size={36} color="#C4C4BE" />
-            </ImagemPlaceholder>
-          )}
+          <ScrollView
+            style={{ flexGrow: 0, flexShrink: 1 }}
+            showsVerticalScrollIndicator={false}
+          >
+            {item.image ? (
+              <ImagemGrande source={{ uri: item.image }} resizeMode="cover" />
+            ) : (
+              <ImagemPlaceholder>
+                <Ionicons name="image-outline" size={36} color="#C4C4BE" />
+              </ImagemPlaceholder>
+            )}
 
-          <Titulo>{item.title}</Titulo>
-          <Preco>{formatPrice(item.price)}</Preco>
+            <Titulo>{item.title}</Titulo>
+            <Preco>{formatPrice(item.price)}</Preco>
 
-          <InfoRow>
-            <InfoLabel>Estoque disponível</InfoLabel>
-            <InfoValue>{estoqueDisponivel} un</InfoValue>
-          </InfoRow>
-
-          {item.category && (
             <InfoRow>
-              <InfoLabel>Categoria</InfoLabel>
-              <InfoValue>{item.category === 'ingressos' ? 'Ingresso' : 'Produto'}</InfoValue>
+              <InfoLabel>Estoque disponível</InfoLabel>
+              <InfoValue>{estoqueDisponivel} un</InfoValue>
             </InfoRow>
-          )}
 
-          {!!item.observacoes && (
-            <Observacoes>{item.observacoes}</Observacoes>
-          )}
+            {item.category && (
+              <InfoRow>
+                <InfoLabel>Categoria</InfoLabel>
+                <InfoValue>{item.category === 'ingressos' ? 'Ingresso' : 'Produto'}</InfoValue>
+              </InfoRow>
+            )}
+
+            {!!item.observacoes && (
+              <Observacoes>{item.observacoes}</Observacoes>
+            )}
+          </ScrollView>
         </Content>
       </Overlay>
     </Modal>

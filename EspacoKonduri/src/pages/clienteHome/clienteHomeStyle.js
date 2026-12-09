@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -39,13 +40,13 @@ export const AvatarPlaceholder = styled.View`
   align-items: center;
 `;
 
-export const Greeting = styled.Text`
+export const Greeting = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -68,7 +69,7 @@ export const StatusDot = styled.View`
   margin-right: 5px;
 `;
 
-export const StatusText = styled.Text`
+export const StatusText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${(props) => (props.aberto ? '#137333' : '#C0392B')};
@@ -86,7 +87,7 @@ export const SearchContainer = styled.View`
   margin-top: 16px;
 `;
 
-export const SearchInput = styled.TextInput`
+export const SearchInput = styled(CampoTexto)`
   flex: 1;
   font-size: 14px;
   color: #1A1A1A;
@@ -103,7 +104,7 @@ export const ClosedOperationBanner = styled.View`
   margin-bottom: 10px;
 `;
 
-export const ClosedOperationText = styled.Text`
+export const ClosedOperationText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   font-weight: bold;
@@ -121,7 +122,7 @@ export const PedidoAtivoBanner = styled.TouchableOpacity`
   margin-bottom: 10px;
 `;
 
-export const PedidoAtivoText = styled.Text`
+export const PedidoAtivoText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   font-weight: bold;
@@ -138,7 +139,7 @@ export const SectionHeader = styled.View`
   margin-top: 4px;
 `;
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
@@ -161,7 +162,7 @@ export const SortChip = styled.TouchableOpacity`
   margin-right: 8px;
 `;
 
-export const SortChipText = styled.Text`
+export const SortChipText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${(props) => (props.active ? '#1A1A1A' : '#6B6B6B')};
@@ -178,7 +179,7 @@ export const EmptyState = styled.View`
   padding: 60px 20px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;

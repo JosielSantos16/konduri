@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -23,13 +24,13 @@ export const BackButton = styled.TouchableOpacity`
 
 export const HeaderTitles = styled.View``;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderDate = styled.Text`
+export const HeaderDate = styled(Texto)`
   font-size: 13px;
   color: #6B5300;
   font-weight: bold;
@@ -57,14 +58,14 @@ export const TotaisHeaderLeft = styled.View`
   align-items: center;
 `;
 
-export const TotaisTitle = styled.Text`
+export const TotaisTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #FFFFFF;
   margin-left: 8px;
 `;
 
-export const TotaisBadge = styled.Text`
+export const TotaisBadge = styled(Texto)`
   font-size: 11px;
   color: rgba(255,255,255,0.6);
   font-weight: bold;
@@ -77,12 +78,12 @@ export const TotaisRow = styled.View`
   margin-bottom: 10px;
 `;
 
-export const TotaisLabel = styled.Text`
+export const TotaisLabel = styled(Texto)`
   font-size: 14px;
   color: rgba(255,255,255,0.85);
 `;
 
-export const TotaisValue = styled.Text`
+export const TotaisValue = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;
@@ -97,7 +98,7 @@ export const Card = styled.View`
   border-color: #E6E6E0;
 `;
 
-export const CardTitle = styled.Text`
+export const CardTitle = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
@@ -109,7 +110,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
@@ -129,7 +130,7 @@ export const InputContainer = styled.View`
   height: 50px;
 `;
 
-export const InputText = styled.Text`
+export const InputText = styled(Texto)`
   font-size: 15px;
   color: #1A1A1A;
   font-weight: bold;
@@ -138,7 +139,7 @@ export const InputText = styled.Text`
 export const FinalizeButton = styled.TouchableOpacity`
   background-color: #E0A800;
   border-radius: 12px;
-  height: 54px;
+  min-height: 54px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
@@ -146,7 +147,7 @@ export const FinalizeButton = styled.TouchableOpacity`
   margin-bottom: 30px;
 `;
 
-export const FinalizeButtonText = styled.Text`
+export const FinalizeButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
@@ -163,7 +164,7 @@ export const ErrorBox = styled.View`
   margin-bottom: 16px;
 `;
 
-export const ErrorText = styled.Text`
+export const ErrorText = styled(Texto)`
   color: #C0392B;
   font-size: 13px;
   text-align: center;

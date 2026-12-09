@@ -8,8 +8,9 @@ export const Overlay = styled.TouchableOpacity`
 `;
 
 export const FotoGrande = styled.Image`
-  width: 320px;
-  height: 320px;
+  width: 90%;
+  max-width: 320px;
+  aspect-ratio: 1;
   border-radius: 16px;
 `;
 

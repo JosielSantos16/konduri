@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const TabContainer = styled.View`
   flex-direction: row;
@@ -19,14 +20,14 @@ export const TabButton = styled.TouchableOpacity`
   elevation: ${props => (props.active ? 2 : 0)};
 `;
 
-export const TabText = styled.Text`
+export const TabText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: ${props => (props.active ? '#1A1A1A' : '#6B6B6B')};
   margin-left: 6px;
 `;
 
-export const TabCount = styled.Text`
+export const TabCount = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: ${props => (props.active ? 'rgba(255,255,255,0.8)' : '#9E9E9E')};

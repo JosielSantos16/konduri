@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../../styles/TextoEscalavel';
 
 export const DetalheOverlay = styled.View`
   flex: 1;
@@ -21,7 +22,7 @@ export const DetalheHeader = styled.View`
   margin-bottom: 16px;
 `;
 
-export const DetalheTitle = styled.Text`
+export const DetalheTitle = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
@@ -37,12 +38,12 @@ export const DetalheInfoRow = styled.View`
   margin-bottom: 4px;
 `;
 
-export const DetalheInfoLabel = styled.Text`
+export const DetalheInfoLabel = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
 
-export const DetalheInfoValue = styled.Text`
+export const DetalheInfoValue = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -84,19 +85,19 @@ export const DetalheItemInfo = styled.View`
   flex: 1;
 `;
 
-export const DetalheItemNome = styled.Text`
+export const DetalheItemNome = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const DetalheItemQty = styled.Text`
+export const DetalheItemQty = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
 `;
 
-export const DetalheItemSubtotal = styled.Text`
+export const DetalheItemSubtotal = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #6B5300;
@@ -109,13 +110,13 @@ export const DetalheTotalRow = styled.View`
   padding-top: 14px;
 `;
 
-export const DetalheTotalLabel = styled.Text`
+export const DetalheTotalLabel = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const DetalheTotalValue = styled.Text`
+export const DetalheTotalValue = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: ${(props) => (props.cancelada ? '#9E9E9E' : '#6B5300')};
@@ -134,7 +135,7 @@ export const CanceladaBadge = styled.View`
   margin-bottom: 12px;
 `;
 
-export const CanceladaBadgeText = styled.Text`
+export const CanceladaBadgeText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #C0392B;
@@ -149,18 +150,18 @@ export const CancelarButton = styled.TouchableOpacity`
   border-width: 1.5px;
   border-color: #C0392B;
   border-radius: 12px;
-  height: 48px;
+  min-height: 48px;
   margin-top: 16px;
 `;
 
-export const CancelarButtonText = styled.Text`
+export const CancelarButtonText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #C0392B;
   margin-left: 6px;
 `;
 
-export const CancelamentoTitulo = styled.Text`
+export const CancelamentoTitulo = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -168,7 +169,7 @@ export const CancelamentoTitulo = styled.Text`
   margin-bottom: 8px;
 `;
 
-export const MotivoInput = styled.TextInput`
+export const MotivoInput = styled(CampoTexto)`
   background-color: #FAFAF7;
   border-radius: 12px;
   border-width: 1px;
@@ -180,7 +181,7 @@ export const MotivoInput = styled.TextInput`
   text-align-vertical: top;
 `;
 
-export const MotivoContador = styled.Text`
+export const MotivoContador = styled(Texto)`
   font-size: 11px;
   color: #9E9E9E;
   text-align: right;
@@ -195,7 +196,7 @@ export const AvisoBox = styled.View`
   margin-top: 12px;
 `;
 
-export const AvisoTexto = styled.Text`
+export const AvisoTexto = styled(Texto)`
   flex: 1;
   font-size: 13px;
   line-height: 18px;
@@ -218,7 +219,7 @@ export const BotaoSecundario = styled.TouchableOpacity`
   margin-right: 8px;
 `;
 
-export const BotaoSecundarioTexto = styled.Text`
+export const BotaoSecundarioTexto = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #333333;
@@ -234,7 +235,7 @@ export const BotaoPerigo = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.5 : 1)};
 `;
 
-export const BotaoPerigoTexto = styled.Text`
+export const BotaoPerigoTexto = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #FFFFFF;

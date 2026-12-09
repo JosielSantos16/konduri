@@ -1,10 +1,10 @@
 import styled from 'styled-components/native';
+import TelaRolavel from '../../styles/TelaRolavel';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
-export const Container = styled.KeyboardAvoidingView`
+export const Container = styled(TelaRolavel)`
   flex: 1;
   background-color: #FAFAF7;
-  justify-content: center;
-  padding: 24px;
 `;
 
 export const LogoContainer = styled.View`
@@ -20,7 +20,7 @@ export const LogoImage = styled.Image`
   border-color: #1A1A1A;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 26px;
   font-weight: bold;
   color: #1A1A1A;
@@ -28,7 +28,7 @@ export const Title = styled.Text`
   letter-spacing: 1px;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #5E5E5E;
   text-align: center;
@@ -39,7 +39,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -57,7 +57,7 @@ export const InputContainer = styled.View`
   height: 52px;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
@@ -68,7 +68,7 @@ export const EyeButton = styled.TouchableOpacity`
   margin-left: 6px;
 `;
 
-export const ErrorText = styled.Text`
+export const ErrorText = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
@@ -77,12 +77,12 @@ export const ErrorText = styled.Text`
 export const CreateButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   justify-content: center;
   align-items: center;
 `;
 
-export const CreateButtonText = styled.Text`
+export const CreateButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;
@@ -98,7 +98,7 @@ export const GeneralErrorBox = styled.View`
   margin-bottom: 14px;
 `;
 
-export const GeneralErrorText = styled.Text`
+export const GeneralErrorText = styled(Texto)`
   color: #C0392B;
   font-size: 13px;
   text-align: center;

@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../../styles/TextoEscalavel';
 
 export const ComissaoCard = styled.View`
   background-color: #FFFFFF;
@@ -16,13 +17,13 @@ export const ComissaoHeader = styled.View`
   margin-bottom: 10px;
 `;
 
-export const ComissaoNome = styled.Text`
+export const ComissaoNome = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ComissaoBase = styled.Text`
+export const ComissaoBase = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
 `;
@@ -43,14 +44,14 @@ export const ComissaoInputContainer = styled.View`
   margin-right: 8px;
 `;
 
-export const ComissaoInput = styled.TextInput`
+export const ComissaoInput = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ComissaoPercentSymbol = styled.Text`
+export const ComissaoPercentSymbol = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #6B6B6B;
@@ -59,13 +60,13 @@ export const ComissaoPercentSymbol = styled.Text`
 export const ComissaoSaveButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 10px;
-  height: 44px;
+  min-height: 44px;
   padding-horizontal: 16px;
   justify-content: center;
   align-items: center;
 `;
 
-export const ComissaoSaveButtonText = styled.Text`
+export const ComissaoSaveButtonText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #FFFFFF;
@@ -81,12 +82,12 @@ export const ComissaoSavedBox = styled.View`
   margin-top: 8px;
 `;
 
-export const ComissaoSavedText = styled.Text`
+export const ComissaoSavedText = styled(Texto)`
   font-size: 12px;
   color: #1A1A1A;
 `;
 
-export const ComissaoSavedValue = styled.Text`
+export const ComissaoSavedValue = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;

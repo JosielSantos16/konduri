@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const SheetContainer = styled.View`
   position: absolute;
@@ -45,18 +46,18 @@ export const SheetRow = styled.View`
   margin-bottom: 10px;
 `;
 
-export const SheetRowLabel = styled.Text`
+export const SheetRowLabel = styled(Texto)`
   font-size: 13px;
   color: #C4C4BE;
 `;
 
-export const SheetRowValue = styled.Text`
+export const SheetRowValue = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #FFFFFF;
 `;
 
-export const SheetSectionTitle = styled.Text`
+export const SheetSectionTitle = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #9E9E9E;

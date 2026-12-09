@@ -1,6 +1,7 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -17,7 +18,7 @@ export const MethodCard = styled.TouchableOpacity`
   flex: 1;
   background-color: #FFFFFF;
   border-radius: 16px;
-  padding: 16px 6px;
+  padding: 14px 4px;
   align-items: center;
   margin-horizontal: 4px;
   border-width: 2px;
@@ -35,14 +36,16 @@ export const MethodIconContainer = styled.View`
   margin-bottom: 10px;
 `;
 
-export const MethodTitle = styled.Text`
+export const MethodTitle = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 4px;
+  text-align: center;
+  align-self: stretch;
 `;
 
-export const MethodSubtitle = styled.Text`
+export const MethodSubtitle = styled(Texto)`
   font-size: 11px;
   color: #6B6B6B;
   text-align: center;

@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const SaleCard = styled.TouchableOpacity`
   background-color: #FFFFFF;
@@ -56,19 +57,19 @@ export const SaleInfo = styled.View`
   flex: 1;
 `;
 
-export const SaleTitle = styled.Text`
+export const SaleTitle = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
   margin-bottom: 2px;
 `;
 
-export const SaleDetails = styled.Text`
+export const SaleDetails = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
 `;
 
-export const SalePrice = styled.Text`
+export const SalePrice = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: ${(props) => (props.cancelada ? '#9E9E9E' : '#1A1A1A')};
@@ -83,7 +84,7 @@ export const CanceladaSelo = styled.View`
   margin-right: 6px;
 `;
 
-export const CanceladaSeloTexto = styled.Text`
+export const CanceladaSeloTexto = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #C0392B;

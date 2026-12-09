@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 // Estilos comuns aos cards da Gestão (resultado, rentabilidade, margem, comparação)
 
@@ -17,7 +18,7 @@ export const CardHeader = styled.View`
   margin-bottom: 10px;
 `;
 
-export const CardTitulo = styled.Text`
+export const CardTitulo = styled(Texto)`
   flex: 1;
   font-size: 12px;
   font-weight: bold;
@@ -32,14 +33,14 @@ export const CardAcao = styled.TouchableOpacity`
   padding: 4px 0 4px 8px;
 `;
 
-export const CardAcaoTexto = styled.Text`
+export const CardAcaoTexto = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #8A6A00;
   margin-left: 4px;
 `;
 
-export const TextoSuave = styled.Text`
+export const TextoSuave = styled(Texto)`
   font-size: 12px;
   line-height: 17px;
   color: #6B6B6B;
@@ -55,20 +56,20 @@ export const DreLinha = styled.View`
   border-top-color: #F1F1EB;
 `;
 
-export const DreLabel = styled.Text`
+export const DreLabel = styled(Texto)`
   flex: 1;
   font-size: ${(props) => (props.total ? '14px' : '13px')};
   font-weight: ${(props) => (props.total ? 'bold' : 'normal')};
   color: ${(props) => (props.total ? '#1A1A1A' : '#333333')};
 `;
 
-export const DreValor = styled.Text`
+export const DreValor = styled(Texto)`
   font-size: ${(props) => (props.total ? '14px' : '13px')};
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
 `;
 
-export const DrePercentual = styled.Text`
+export const DrePercentual = styled(Texto)`
   width: 62px;
   text-align: right;
   font-size: 12px;
@@ -93,7 +94,7 @@ export const Aba = styled.TouchableOpacity`
   background-color: ${(props) => (props.ativa ? '#FFFFFF' : 'transparent')};
 `;
 
-export const AbaTexto = styled.Text`
+export const AbaTexto = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: ${(props) => (props.ativa ? '#6B5300' : '#6B6B6B')};
@@ -112,14 +113,14 @@ export const ProdutoTopo = styled.View`
   align-items: center;
 `;
 
-export const ProdutoPosicao = styled.Text`
+export const ProdutoPosicao = styled(Texto)`
   width: 22px;
   font-size: 12px;
   font-weight: bold;
   color: #9E9E9E;
 `;
 
-export const ProdutoNome = styled.Text`
+export const ProdutoNome = styled(Texto)`
   flex: 1;
   font-size: 14px;
   font-weight: bold;
@@ -134,7 +135,7 @@ export const MargemBadge = styled.View`
   background-color: ${(props) => (props.baixa ? '#FDEDEC' : props.semCusto ? '#F1F1EB' : '#E6F4EA')};
 `;
 
-export const MargemBadgeTexto = styled.Text`
+export const MargemBadgeTexto = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   margin-left: 2px;
@@ -151,14 +152,14 @@ export const ProdutoNumero = styled.View`
   flex: 1;
 `;
 
-export const ProdutoNumeroLabel = styled.Text`
+export const ProdutoNumeroLabel = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: #9E9E9E;
   letter-spacing: 0.4px;
 `;
 
-export const ProdutoNumeroValor = styled.Text`
+export const ProdutoNumeroValor = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #333333;
@@ -170,7 +171,7 @@ export const VerTodos = styled.TouchableOpacity`
   padding-top: 10px;
 `;
 
-export const VerTodosTexto = styled.Text`
+export const VerTodosTexto = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #8A6A00;
@@ -193,14 +194,14 @@ export const TabelaLinha = styled.View`
   border-top-color: #F1F1EB;
 `;
 
-export const ColunaIndicador = styled.Text`
+export const ColunaIndicador = styled(Texto)`
   flex: 1.3;
   font-size: ${(props) => (props.cabecalho ? '11px' : '13px')};
   font-weight: bold;
   color: ${(props) => (props.cabecalho ? '#9E9E9E' : '#1A1A1A')};
 `;
 
-export const ColunaValor = styled.Text`
+export const ColunaValor = styled(Texto)`
   flex: 1;
   text-align: right;
   font-size: ${(props) => (props.cabecalho ? '11px' : '12px')};
@@ -223,7 +224,7 @@ export const ModalConteudo = styled.View`
   padding: 20px;
 `;
 
-export const ModalTitulo = styled.Text`
+export const ModalTitulo = styled(Texto)`
   flex: 1;
   font-size: 16px;
   font-weight: bold;
@@ -242,20 +243,20 @@ export const ModalInputContainer = styled.View`
   margin-top: 14px;
 `;
 
-export const ModalInput = styled.TextInput`
+export const ModalInput = styled(CampoTexto)`
   flex: 1;
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ModalSufixo = styled.Text`
+export const ModalSufixo = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #6B6B6B;
 `;
 
-export const ModalErro = styled.Text`
+export const ModalErro = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
@@ -271,7 +272,7 @@ export const ModalBotao = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.6 : 1)};
 `;
 
-export const ModalBotaoTexto = styled.Text`
+export const ModalBotaoTexto = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;

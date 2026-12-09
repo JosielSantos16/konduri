@@ -1,11 +1,12 @@
 import styled from 'styled-components/native';
+import TelaRolavel from '../../styles/TelaRolavel';
+import { Texto } from '../../styles/TextoEscalavel';
 
-export const Container = styled.SafeAreaView`
+export const Container = styled(TelaRolavel).attrs({
+  centralizarHorizontal: true,
+})`
   flex: 1;
   background-color: #1A1A1A;
-  justify-content: center;
-  align-items: center;
-  padding: 24px;
 `;
 
 export const SuccessIconContainer = styled.View`
@@ -19,7 +20,7 @@ export const SuccessIconContainer = styled.View`
   elevation: 4;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 24px;
   font-weight: bold;
   color: #8A6A00;
@@ -27,7 +28,7 @@ export const Title = styled.Text`
   margin-bottom: 8px;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #C4C4BE;
   text-align: center;
@@ -42,7 +43,7 @@ export const ItemsCard = styled.View`
   margin-bottom: 16px;
 `;
 
-export const ItemsCardTitle = styled.Text`
+export const ItemsCardTitle = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #C4C4BE;
@@ -57,13 +58,13 @@ export const ItemRow = styled.View`
   padding-vertical: 4px;
 `;
 
-export const ItemName = styled.Text`
+export const ItemName = styled(Texto)`
   font-size: 13px;
   color: #FAFAF7;
   flex: 1;
 `;
 
-export const ItemQtyPrice = styled.Text`
+export const ItemQtyPrice = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #C4C4BE;
@@ -85,14 +86,14 @@ export const DetailRow = styled.View`
   margin-bottom: 12px;
 `;
 
-export const DetailLabel = styled.Text`
+export const DetailLabel = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
   letter-spacing: 0.5px;
 `;
 
-export const DetailValue = styled.Text`
+export const DetailValue = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -118,7 +119,7 @@ export const PrintStatusBox = styled.View`
   margin-bottom: 14px;
 `;
 
-export const PrintStatusText = styled.Text`
+export const PrintStatusText = styled(Texto)`
   flex: 1;
   font-size: 13px;
   font-weight: bold;
@@ -141,7 +142,7 @@ export const ActionButtonPrimary = styled.TouchableOpacity`
   elevation: 3;
 `;
 
-export const ActionButtonPrimaryText = styled.Text`
+export const ActionButtonPrimaryText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
@@ -162,7 +163,7 @@ export const ActionButtonSecondary = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.5 : 1)};
 `;
 
-export const ActionButtonSecondaryText = styled.Text`
+export const ActionButtonSecondaryText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #8A6A00;
@@ -171,13 +172,13 @@ export const ActionButtonSecondaryText = styled.Text`
 
 export const ShareButton = styled.TouchableOpacity`
   background-color: transparent;
-  height: 44px;
+  min-height: 44px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
 `;
 
-export const ShareButtonText = styled.Text`
+export const ShareButtonText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #C4C4BE;

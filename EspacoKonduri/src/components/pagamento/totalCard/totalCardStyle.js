@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const TotalCard = styled.View`
   background-color: #1A1A1A;
@@ -8,7 +9,7 @@ export const TotalCard = styled.View`
   elevation: 2;
 `;
 
-export const TotalLabel = styled.Text`
+export const TotalLabel = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #9E9E9E;
@@ -16,7 +17,7 @@ export const TotalLabel = styled.Text`
   margin-bottom: 5px;
 `;
 
-export const TotalValue = styled.Text`
+export const TotalValue = styled(Texto)`
   font-size: 32px;
   font-weight: bold;
   color: #8A6A00;
@@ -29,7 +30,7 @@ export const TotalDivider = styled.View`
   margin-bottom: 12px;
 `;
 
-export const TotalDetails = styled.Text`
+export const TotalDetails = styled(Texto)`
   font-size: 12px;
   color: #C4C4BE;
 `;

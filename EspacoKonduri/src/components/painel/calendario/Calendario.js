@@ -3,6 +3,7 @@ import { Modal, TouchableOpacity } from 'react-native';
 import { Calendar, LocaleConfig } from 'react-native-calendars';
 import { Ionicons } from '@expo/vector-icons';
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 LocaleConfig.locales['pt-br'] = {
   monthNames: [
@@ -43,7 +44,7 @@ const CalendarHeader = styled.View`
   padding: 12px 8px;
 `;
 
-const CalendarTitle = styled.Text`
+const CalendarTitle = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #1A1A1A;
@@ -69,7 +70,7 @@ const LegendDot = styled.View`
   margin-right: 5px;
 `;
 
-const LegendText = styled.Text`
+const LegendText = styled(Texto)`
   font-size: 11px;
   color: #6B6B6B;
 `;

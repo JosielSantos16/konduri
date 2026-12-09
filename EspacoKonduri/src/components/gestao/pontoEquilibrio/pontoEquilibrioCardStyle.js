@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const EquilibrioCard = styled.View`
   background-color: #FFFFFF;
@@ -16,12 +17,12 @@ export const EquilibrioLinha = styled.View`
   margin-top: 8px;
 `;
 
-export const EquilibrioLabel = styled.Text`
+export const EquilibrioLabel = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
 
-export const EquilibrioValor = styled.Text`
+export const EquilibrioValor = styled(Texto)`
   font-size: 17px;
   font-weight: bold;
   color: #1A1A1A;
@@ -41,7 +42,7 @@ export const BarraPreenchida = styled.View`
   background-color: ${(props) => (props.atingido ? '#2E9E5B' : '#FFD000')};
 `;
 
-export const BarraLegenda = styled.Text`
+export const BarraLegenda = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #333333;
@@ -49,14 +50,14 @@ export const BarraLegenda = styled.Text`
   margin-top: 4px;
 `;
 
-export const EquilibrioMensagem = styled.Text`
+export const EquilibrioMensagem = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
   margin-top: 12px;
 `;
 
-export const EquilibrioSubmensagem = styled.Text`
+export const EquilibrioSubmensagem = styled(Texto)`
   font-size: 12px;
   line-height: 17px;
   color: #6B6B6B;
@@ -76,14 +77,14 @@ export const MetaDiariaBloco = styled.View`
   align-items: center;
 `;
 
-export const MetaDiariaLabel = styled.Text`
+export const MetaDiariaLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B5300;
   letter-spacing: 0.5px;
 `;
 
-export const MetaDiariaValor = styled.Text`
+export const MetaDiariaValor = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -96,7 +97,7 @@ export const EquilibrioHeader = styled.View`
   margin-bottom: 4px;
 `;
 
-export const EquilibrioTitulo = styled.Text`
+export const EquilibrioTitulo = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 0.8px;

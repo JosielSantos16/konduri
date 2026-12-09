@@ -8,6 +8,8 @@ import { formatPrice } from "../../utils/formatPrice";
 import { criarPedidoImpressao } from "../../services/queries/impressaoQueries";
 import {
   Container,
+  Conteudo,
+  RodapeFixo,
   FinalizeButton,
   FinalizeButtonText,
   ItemsSummaryCard,
@@ -158,60 +160,68 @@ export default function Pagamento() {
       <Container>
         <PagamentoHeader onBack={() => (finalizando ? null : router.back())} />
 
-        <VendaTotalCard
-          total={totalVenda}
-          atendente={responsavel || "Operador"}
-          caixaId={operacaoId ? operacaoId.slice(-4).toUpperCase() : "—"}
-        />
-
-        {itensVenda.length > 0 && (
-          <ItemsSummaryCard>
-            <ItemsSummaryTitle>ITENS DA VENDA</ItemsSummaryTitle>
-            {itensVenda.map((item, index) => (
-              <ItemRow key={`${item.id || item.title}-${index}`}>
-                <ItemName numberOfLines={1}>
-                  {item.qty}x {item.title}
-                </ItemName>
-                <ItemQtyPrice>{formatPrice(item.qty * item.price)}</ItemQtyPrice>
-              </ItemRow>
-            ))}
-          </ItemsSummaryCard>
-        )}
-
-        <PaymentMethodSelector
-          selected={selectedMethod}
-          onSelect={setSelectedMethod}
-          disabled={finalizando}
-        />
-
-        {(selectedMethod === "pix" || selectedMethod === "cartao") && (
-          <MaquininhaCard>
-            <Ionicons name="card-outline" size={20} color="#6B5300" />
-            <MaquininhaText>
-              Processe o pagamento na maquininha e confirme abaixo.
-            </MaquininhaText>
-          </MaquininhaCard>
-        )}
-
-        {selectedMethod === "dinheiro" && (
-          <TrocoCalculator
-            valorRecebido={valorRecebido}
-            onChangeValorRecebido={setValorRecebido}
-            troco={troco}
-            insuficiente={insuficiente}
-          />
-        )}
-
-        <FinalizeButton
-          disabled={!podeFinalizar}
-          style={{ opacity: podeFinalizar ? 1 : 0.5 }}
-          onPress={handleFinalizar}
+        <Conteudo
+          showsVerticalScrollIndicator={false}
+          keyboardShouldPersistTaps="handled"
+          contentContainerStyle={{ paddingBottom: 12 }}
         >
-          <Ionicons name="checkmark-circle-outline" size={22} color="#1A1A1A" />
-          <FinalizeButtonText>
-            {finalizando ? "Registrando..." : "Finalizar e Emitir Comprovante"}
-          </FinalizeButtonText>
-        </FinalizeButton>
+          <VendaTotalCard
+            total={totalVenda}
+            atendente={responsavel || "Operador"}
+            caixaId={operacaoId ? operacaoId.slice(-4).toUpperCase() : "—"}
+          />
+
+          {itensVenda.length > 0 && (
+            <ItemsSummaryCard>
+              <ItemsSummaryTitle>ITENS DA VENDA</ItemsSummaryTitle>
+              {itensVenda.map((item, index) => (
+                <ItemRow key={`${item.id || item.title}-${index}`}>
+                  <ItemName numberOfLines={1}>
+                    {item.qty}x {item.title}
+                  </ItemName>
+                  <ItemQtyPrice>{formatPrice(item.qty * item.price)}</ItemQtyPrice>
+                </ItemRow>
+              ))}
+            </ItemsSummaryCard>
+          )}
+
+          <PaymentMethodSelector
+            selected={selectedMethod}
+            onSelect={setSelectedMethod}
+            disabled={finalizando}
+          />
+
+          {(selectedMethod === "pix" || selectedMethod === "cartao") && (
+            <MaquininhaCard>
+              <Ionicons name="card-outline" size={20} color="#6B5300" />
+              <MaquininhaText>
+                Processe o pagamento na maquininha e confirme abaixo.
+              </MaquininhaText>
+            </MaquininhaCard>
+          )}
+
+          {selectedMethod === "dinheiro" && (
+            <TrocoCalculator
+              valorRecebido={valorRecebido}
+              onChangeValorRecebido={setValorRecebido}
+              troco={troco}
+              insuficiente={insuficiente}
+            />
+          )}
+        </Conteudo>
+
+        <RodapeFixo>
+          <FinalizeButton
+            disabled={!podeFinalizar}
+            style={{ opacity: podeFinalizar ? 1 : 0.5 }}
+            onPress={handleFinalizar}
+          >
+            <Ionicons name="checkmark-circle-outline" size={22} color="#1A1A1A" />
+            <FinalizeButtonText numberOfLines={1} adjustsFontSizeToFit>
+              {finalizando ? "Registrando..." : "Finalizar e Emitir Comprovante"}
+            </FinalizeButtonText>
+          </FinalizeButton>
+        </RodapeFixo>
       </Container>
     </SafeContainer>
   );

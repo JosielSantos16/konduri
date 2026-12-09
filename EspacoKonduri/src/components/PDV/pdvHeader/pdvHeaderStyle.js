@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const Header = styled.View`
   flex-direction: row;
@@ -13,13 +14,13 @@ export const UserInfo = styled.View`
   flex-direction: column;
 `;
 
-export const UserName = styled.Text`
+export const UserName = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const UserRole = styled.Text`
+export const UserRole = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
@@ -46,7 +47,7 @@ export const StatusDot = styled.View`
   margin-right: 6px;
 `;
 
-export const StatusText = styled.Text`
+export const StatusText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.aberto ? '#137333' : '#C0392B')};

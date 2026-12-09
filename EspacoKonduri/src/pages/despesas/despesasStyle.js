@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -17,13 +18,13 @@ export const BackButton = styled.TouchableOpacity`
 
 export const HeaderTitles = styled.View``;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderSubtitle = styled.Text`
+export const HeaderSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -50,7 +51,7 @@ export const MonthArrow = styled.TouchableOpacity`
   background-color: #F1F1EB;
 `;
 
-export const MonthLabel = styled.Text`
+export const MonthLabel = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -78,21 +79,21 @@ export const ResumoBloco = styled.View`
   flex: 1;
 `;
 
-export const ResumoLabel = styled.Text`
+export const ResumoLabel = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
   letter-spacing: 0.5px;
 `;
 
-export const ResumoValor = styled.Text`
+export const ResumoValor = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
   margin-top: 4px;
 `;
 
-export const ResumoExtra = styled.Text`
+export const ResumoExtra = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -107,13 +108,13 @@ export const ResumoRodape = styled.View`
   padding-top: 10px;
 `;
 
-export const ResumoRodapeTexto = styled.Text`
+export const ResumoRodapeTexto = styled(Texto)`
   font-size: 13px;
   color: #6B5300;
   margin-left: 6px;
 `;
 
-export const SectionTitle = styled.Text`
+export const SectionTitle = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #6B6B6B;
@@ -141,13 +142,13 @@ export const DespesaInfo = styled.View`
   margin-right: 10px;
 `;
 
-export const DespesaDescricao = styled.Text`
+export const DespesaDescricao = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const DespesaDetalhe = styled.Text`
+export const DespesaDetalhe = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 3px;
@@ -157,7 +158,7 @@ export const DespesaLado = styled.View`
   align-items: flex-end;
 `;
 
-export const DespesaValor = styled.Text`
+export const DespesaValor = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -172,7 +173,7 @@ export const PagoChip = styled.TouchableOpacity`
   background-color: ${(props) => (props.pago ? '#E6F4EA' : '#FFF7D1')};
 `;
 
-export const PagoChipText = styled.Text`
+export const PagoChipText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   margin-left: 4px;
@@ -186,13 +187,13 @@ export const AutomaticoChip = styled.View`
   background-color: #F1F1EB;
 `;
 
-export const AutomaticoChipText = styled.Text`
+export const AutomaticoChipText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
 `;
 
-export const EmptyText = styled.Text`
+export const EmptyText = styled(Texto)`
   font-size: 13px;
   color: #9E9E9E;
   margin-bottom: 10px;
@@ -214,7 +215,7 @@ export const FAB = styled.TouchableOpacity`
   shadow-radius: 6px;
 `;
 
-export const FABText = styled.Text`
+export const FABText = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #FFFFFF;

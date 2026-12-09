@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -15,13 +16,13 @@ export const BackButton = styled.TouchableOpacity`
   margin-right: 12px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;

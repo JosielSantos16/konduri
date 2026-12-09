@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 // Estilos das telas de entradas (reserva do cliente, portaria e admin),
 // na paleta da logo: amarelo-ouro e preto sobre fundo claro
@@ -27,13 +28,13 @@ export const HeaderTextos = styled.View`
   flex: 1;
 `;
 
-export const HeaderTitle = styled.Text`
+export const HeaderTitle = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const HeaderSubtitle = styled.Text`
+export const HeaderSubtitle = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -55,7 +56,7 @@ export const CardDestaque = styled.View`
   margin-bottom: 12px;
 `;
 
-export const CardTitulo = styled.Text`
+export const CardTitulo = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 0.8px;
@@ -70,24 +71,24 @@ export const Linha = styled.View`
   padding-vertical: 6px;
 `;
 
-export const Rotulo = styled.Text`
+export const Rotulo = styled(Texto)`
   font-size: 13px;
   color: ${(props) => props.cor || '#6B6B6B'};
 `;
 
-export const Valor = styled.Text`
+export const Valor = styled(Texto)`
   font-size: ${(props) => (props.grande ? '24px' : '15px')};
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
 `;
 
-export const TextoSuave = styled.Text`
+export const TextoSuave = styled(Texto)`
   font-size: 12px;
   line-height: 17px;
   color: ${(props) => props.cor || '#6B6B6B'};
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #333333;
@@ -109,25 +110,25 @@ export const InputContainer = styled.View`
   height: 50px;
 `;
 
-export const Input = styled.TextInput`
+export const Input = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
 `;
 
-export const InputTexto = styled.Text`
+export const InputTexto = styled(Texto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
 `;
 
-export const Prefixo = styled.Text`
+export const Prefixo = styled(Texto)`
   font-size: 15px;
   color: #6B6B6B;
   margin-right: 6px;
 `;
 
-export const ErroTexto = styled.Text`
+export const ErroTexto = styled(Texto)`
   font-size: 12px;
   color: #C0392B;
   margin-top: 4px;
@@ -151,7 +152,7 @@ export const ContadorBotao = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.35 : 1)};
 `;
 
-export const ContadorValor = styled.Text`
+export const ContadorValor = styled(Texto)`
   min-width: 44px;
   text-align: center;
   font-size: 18px;
@@ -176,7 +177,7 @@ export const Opcao = styled.TouchableOpacity`
   background-color: ${(props) => (props.selecionada ? '#FFD000' : '#FFFFFF')};
 `;
 
-export const OpcaoTexto = styled.Text`
+export const OpcaoTexto = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -195,7 +196,7 @@ export const BotaoPrincipal = styled.TouchableOpacity`
   opacity: ${(props) => (props.disabled ? 0.5 : 1)};
 `;
 
-export const BotaoPrincipalTexto = styled.Text`
+export const BotaoPrincipalTexto = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -212,7 +213,7 @@ export const BotaoSecundario = styled.TouchableOpacity`
   padding: 8px 12px;
 `;
 
-export const BotaoSecundarioTexto = styled.Text`
+export const BotaoSecundarioTexto = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: ${(props) => props.cor || '#1A1A1A'};
@@ -232,13 +233,13 @@ export const ItemInfo = styled.View`
   margin-right: 10px;
 `;
 
-export const ItemTitulo = styled.Text`
+export const ItemTitulo = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const ItemDetalhe = styled.Text`
+export const ItemDetalhe = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -250,7 +251,7 @@ export const Selo = styled.View`
   background-color: ${(props) => props.bg || '#F1F1EB'};
 `;
 
-export const SeloTexto = styled.Text`
+export const SeloTexto = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${(props) => props.cor || '#6B6B6B'};
@@ -264,7 +265,7 @@ export const AvisoBox = styled.View`
   margin-bottom: 12px;
 `;
 
-export const AvisoTexto = styled.Text`
+export const AvisoTexto = styled(Texto)`
   flex: 1;
   font-size: 12px;
   line-height: 17px;
@@ -296,7 +297,7 @@ export const TabelaLinha = styled.View`
   border-top-color: #F1F1EB;
 `;
 
-export const Coluna = styled.Text`
+export const Coluna = styled(Texto)`
   flex: ${(props) => props.flex || 1};
   text-align: ${(props) => props.alinhar || 'right'};
   font-size: ${(props) => (props.cabecalho ? '11px' : '12px')};
@@ -327,7 +328,7 @@ export const ModalCabecalho = styled.View`
   margin-bottom: 14px;
 `;
 
-export const ModalTitulo = styled.Text`
+export const ModalTitulo = styled(Texto)`
   font-size: 18px;
   font-weight: bold;
   color: #1A1A1A;
@@ -355,13 +356,13 @@ export const BannerIcone = styled.View`
   margin-right: 12px;
 `;
 
-export const BannerTitulo = styled.Text`
+export const BannerTitulo = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #FFFFFF;
 `;
 
-export const BannerTexto = styled.Text`
+export const BannerTexto = styled(Texto)`
   font-size: 12px;
   color: #FFD000;
   margin-top: 2px;

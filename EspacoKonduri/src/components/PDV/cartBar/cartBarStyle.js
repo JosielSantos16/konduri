@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const CartBar = styled.View`
   background-color: #FFFFFF;
@@ -23,7 +24,7 @@ export const CartBarInfo = styled.View`
   align-items: center;
 `;
 
-export const CartItemsText = styled.Text`
+export const CartItemsText = styled(Texto)`
   font-size: 14px;
   color: #5E5E5E;
 `;
@@ -33,7 +34,7 @@ export const CartTotalRow = styled.View`
   align-items: center;
 `;
 
-export const CartTotalText = styled.Text`
+export const CartTotalText = styled(Texto)`
   font-size: 20px;
   font-weight: bold;
   color: #6B5300;
@@ -60,13 +61,13 @@ export const FinalizeButton = styled.TouchableOpacity`
   flex: 1;
   background-color: #1A1A1A;
   border-radius: 12px;
-  height: 52px;
+  min-height: 52px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
 `;
 
-export const FinalizeButtonText = styled.Text`
+export const FinalizeButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;
@@ -80,7 +81,7 @@ export const ObservacaoRow = styled.TouchableOpacity`
   margin-bottom: 8px;
 `;
 
-export const ObservacaoText = styled.Text`
+export const ObservacaoText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   color: ${(props) => (props.temTexto ? '#1A1A1A' : '#9E9E9E')};

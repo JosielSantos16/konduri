@@ -38,8 +38,10 @@ export default function PaymentMethodSelector({ selected, onSelect, disabled }) 
             <MethodIconContainer>
               <Ionicons name={method.icon} size={22} color={method.color} />
             </MethodIconContainer>
-            <MethodTitle>{method.title}</MethodTitle>
-            <MethodSubtitle>{method.subtitle}</MethodSubtitle>
+            <MethodTitle numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+              {method.title}
+            </MethodTitle>
+            <MethodSubtitle numberOfLines={2}>{method.subtitle}</MethodSubtitle>
           </MethodCard>
         ))}
       </PaymentMethodsContainer>

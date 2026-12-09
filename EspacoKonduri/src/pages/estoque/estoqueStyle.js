@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.SafeAreaView`
   flex: 1;
@@ -9,13 +10,13 @@ export const Header = styled.View`
   padding: 20px 20px 10px 20px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 24px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-bottom: 15px;
@@ -33,7 +34,7 @@ export const SearchContainer = styled.View`
   margin-bottom: 10px;
 `;
 
-export const SearchInput = styled.TextInput`
+export const SearchInput = styled(CampoTexto)`
   flex: 1;
   font-size: 15px;
   color: #1A1A1A;
@@ -62,7 +63,7 @@ export const StockInfo = styled.View`
   flex: 1;
 `;
 
-export const StockItemTitle = styled.Text`
+export const StockItemTitle = styled(Texto)`
   font-size: 15px;
   font-weight: bold;
   color: #1A1A1A;
@@ -74,7 +75,7 @@ export const StockDetailsRow = styled.View`
   align-items: center;
 `;
 
-export const StockQuantityText = styled.Text`
+export const StockQuantityText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
@@ -92,7 +93,7 @@ export const StatusBadge = styled.View`
   }};
 `;
 
-export const StatusText = styled.Text`
+export const StatusText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => {
@@ -144,7 +145,7 @@ export const NavItem = styled.TouchableOpacity`
   flex: 1;
 `;
 
-export const NavText = styled.Text`
+export const NavText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${props => (props.active ? '#8A6A00' : '#6B6B6B')};
@@ -158,7 +159,7 @@ export const EmptyState = styled.View`
   padding: 40px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;

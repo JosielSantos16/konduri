@@ -2,6 +2,7 @@ import React from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { useNetworkStatus } from '../../hooks/useNetworkStatus';
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 const Banner = styled.View`
   background-color: #C0392B;
@@ -11,7 +12,7 @@ const Banner = styled.View`
   padding-vertical: 8px;
 `;
 
-const BannerText = styled.Text`
+const BannerText = styled(Texto)`
   color: #FFFFFF;
   font-size: 12px;
   font-weight: bold;

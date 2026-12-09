@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -9,13 +10,13 @@ export const Header = styled.View`
   padding: 20px 20px 10px 20px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 22px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-top: 2px;
@@ -42,7 +43,7 @@ export const PedidoHeader = styled.View`
   margin-bottom: 12px;
 `;
 
-export const PedidoData = styled.Text`
+export const PedidoData = styled(Texto)`
   font-size: 12px;
   color: #6B6B6B;
 `;
@@ -54,7 +55,7 @@ export const StatusBadge = styled.View`
   border-radius: 10px;
 `;
 
-export const StatusBadgeText = styled.Text`
+export const StatusBadgeText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: ${(props) => STATUS_CORES[props.status]?.text || '#6B6B6B'};
@@ -75,13 +76,13 @@ export const ItemRow = styled.View`
   padding-vertical: 4px;
 `;
 
-export const ItemName = styled.Text`
+export const ItemName = styled(Texto)`
   font-size: 13px;
   color: #1A1A1A;
   flex: 1;
 `;
 
-export const ItemQtyPrice = styled.Text`
+export const ItemQtyPrice = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #6B6B6B;
@@ -97,13 +98,13 @@ export const TotalRow = styled.View`
   border-top-color: #F1F1EB;
 `;
 
-export const TotalLabel = styled.Text`
+export const TotalLabel = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
 `;
 
-export const TotalValue = styled.Text`
+export const TotalValue = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #6B5300;
@@ -116,7 +117,7 @@ export const EmptyState = styled.View`
   padding: 60px 20px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;
@@ -134,7 +135,7 @@ export const CancelButton = styled.TouchableOpacity`
   margin-top: 10px;
 `;
 
-export const CancelButtonText = styled.Text`
+export const CancelButtonText = styled(Texto)`
   font-size: 12px;
   font-weight: bold;
   color: #C0392B;
@@ -152,7 +153,7 @@ export const PagamentoBadge = styled.View`
   align-items: center;
 `;
 
-export const PagamentoBadgeText = styled.Text`
+export const PagamentoBadgeText = styled(Texto)`
   font-size: 10px;
   font-weight: bold;
   color: ${(props) => (props.pago ? '#2E5A1E' : '#C0392B')};
@@ -187,7 +188,7 @@ export const RefazerButton = styled.TouchableOpacity`
   margin-top: 10px;
 `;
 
-export const RefazerButtonText = styled.Text`
+export const RefazerButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #1A1A1A;
@@ -203,7 +204,7 @@ export const SwipeDeleteContainer = styled.View`
   margin-bottom: 14px;
 `;
 
-export const SwipeDeleteText = styled.Text`
+export const SwipeDeleteText = styled(Texto)`
   color: #FFFFFF;
   font-weight: bold;
   font-size: 13px;
@@ -221,7 +222,7 @@ export const ClearAllButton = styled.TouchableOpacity`
   padding: 6px 10px;
 `;
 
-export const ClearAllButtonText = styled.Text`
+export const ClearAllButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #C0392B;

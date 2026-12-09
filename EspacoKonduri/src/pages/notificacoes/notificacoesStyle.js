@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -15,7 +16,7 @@ export const BackButton = styled.TouchableOpacity`
   margin-right: 12px;
 `;
 
-export const Title = styled.Text`
+export const Title = styled(Texto)`
   font-size: 19px;
   font-weight: bold;
   color: #1A1A1A;
@@ -66,19 +67,19 @@ export const UnreadDot = styled.View`
   margin-left: 8px;
 `;
 
-export const NotifTitulo = styled.Text`
+export const NotifTitulo = styled(Texto)`
   font-size: 14px;
   font-weight: ${(props) => (props.lida ? '600' : 'bold')};
   color: ${(props) => (props.lida ? '#5E5E5E' : '#1A1A1A')};
   margin-bottom: 3px;
 `;
 
-export const NotifMensagem = styled.Text`
+export const NotifMensagem = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
 `;
 
-export const NotifHora = styled.Text`
+export const NotifHora = styled(Texto)`
   font-size: 11px;
   color: #9E9E9E;
   margin-top: 6px;
@@ -91,7 +92,7 @@ export const EmptyState = styled.View`
   padding: 40px;
 `;
 
-export const EmptyText = styled.Text`
+export const EmptyText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;
@@ -134,7 +135,7 @@ export const NotifValorBadge = styled.View`
   margin-top: 6px;
 `;
 
-export const NotifValorText = styled.Text`
+export const NotifValorText = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B5300;
@@ -177,7 +178,7 @@ export const ClearAllButton = styled.TouchableOpacity`
   padding: 6px 10px;
 `;
 
-export const ClearAllButtonText = styled.Text`
+export const ClearAllButtonText = styled(Texto)`
   font-size: 13px;
   font-weight: bold;
   color: #C0392B;

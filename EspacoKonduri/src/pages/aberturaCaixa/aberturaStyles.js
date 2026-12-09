@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -9,7 +10,7 @@ export const ScrollContainer = styled.ScrollView`
   padding: 20px;
 `;
 
-export const MainTitle = styled.Text`
+export const MainTitle = styled(Texto)`
   font-size: 24px;
   font-weight: bold;
   color: #1A1A1A;
@@ -17,7 +18,7 @@ export const MainTitle = styled.Text`
   margin-bottom: 6px;
 `;
 
-export const Subtitle = styled.Text`
+export const Subtitle = styled(Texto)`
   font-size: 13px;
   color: #6B6B6B;
   margin-bottom: 20px;
@@ -40,7 +41,7 @@ export const CardHeaderRow = styled.View`
   margin-bottom: 18px;
 `;
 
-export const CardSectionTitle = styled.Text`
+export const CardSectionTitle = styled(Texto)`
   font-size: 14px;
   font-weight: bold;
   color: #1A1A1A;
@@ -52,7 +53,7 @@ export const InputGroup = styled.View`
   margin-bottom: 16px;
 `;
 
-export const Label = styled.Text`
+export const Label = styled(Texto)`
   font-size: 11px;
   font-weight: bold;
   color: #6B6B6B;
@@ -72,13 +73,13 @@ export const InputContainer = styled.View`
   height: 50px;
 `;
 
-export const InputText = styled.Text`
+export const InputText = styled(Texto)`
   font-size: 14px;
   color: #1A1A1A;
   font-weight: 500;
 `;
 
-export const StyledTextInput = styled.TextInput`
+export const StyledTextInput = styled(CampoTexto)`
   flex: 1;
   font-size: 14px;
   color: #1A1A1A;
@@ -95,7 +96,7 @@ export const AlertBox = styled.View`
   margin-bottom: 25px;
 `;
 
-export const AlertText = styled.Text`
+export const AlertText = styled(Texto)`
   flex: 1;
   font-size: 13px;
   color: #6B5300;
@@ -106,7 +107,7 @@ export const AlertText = styled.Text`
 export const StartButton = styled.TouchableOpacity`
   background-color: #1A1A1A;
   border-radius: 14px;
-  height: 56px;
+  min-height: 56px;
   flex-direction: row;
   justify-content: center;
   align-items: center;
@@ -114,7 +115,7 @@ export const StartButton = styled.TouchableOpacity`
   margin-bottom: 20px;
 `;
 
-export const StartButtonText = styled.Text`
+export const StartButtonText = styled(Texto)`
   font-size: 16px;
   font-weight: bold;
   color: #FFFFFF;

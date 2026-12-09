@@ -1,4 +1,5 @@
 import styled from "styled-components/native";
+import { Texto } from '../../../styles/TextoEscalavel';
 
 export const ChecklistContainer = styled.View`
   margin-top: -8px;
@@ -12,7 +13,7 @@ export const ChecklistRow = styled.View`
   margin-bottom: 4px;
 `;
 
-export const ChecklistText = styled.Text`
+export const ChecklistText = styled(Texto)`
   font-size: 12px;
   color: ${(props) => (props.ok ? "#2E5A1E" : "#9E9E9E")};
   margin-left: 6px;

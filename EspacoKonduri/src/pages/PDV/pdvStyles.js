@@ -1,4 +1,5 @@
 import styled from 'styled-components/native';
+import { Texto, CampoTexto } from '../../styles/TextoEscalavel';
 
 export const Container = styled.View`
   flex: 1;
@@ -23,7 +24,7 @@ export const SearchContainer = styled.View`
   margin-bottom: 15px;
 `;
 
-export const SearchInput = styled.TextInput`
+export const SearchInput = styled(CampoTexto)`
   flex: 1;
   font-size: 14px;
   color: #1A1A1A;
@@ -39,7 +40,7 @@ export const EmptyState = styled.View`
   padding: 60px 20px;
 `;
 
-export const EmptyStateText = styled.Text`
+export const EmptyStateText = styled(Texto)`
   font-size: 14px;
   color: #6B6B6B;
   text-align: center;
@@ -64,7 +65,7 @@ export const ClosedBanner = styled.View`
   margin-bottom: 15px;
 `;
 
-export const ClosedBannerText = styled.Text`
+export const ClosedBannerText = styled(Texto)`
   flex: 1;
   font-size: 12px;
   font-weight: bold;
